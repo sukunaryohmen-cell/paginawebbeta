@@ -1,0 +1,125 @@
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    background-color: #e7e7e7;
+}
+
+
+.titulo{
+    color: #ffffff;
+    background-color: rgb(0, 0, 0);
+    padding: 1rem 1rem;
+}
+
+.titulo h1{
+    text-align: center;
+    font-size: 4rem;
+}
+
+.Contenedor{
+    width: 400px;
+    margin: 0 auto;
+}
+.dentro h2, .dentro video, .dentro2 h2, .dentro2 audio {
+    text-align: center;
+}
+
+.dentro p, .dentro2p{
+    text-align: left;
+}
+
+section article{
+    transition: box-shadow 0.3s ease;
+    background-color: #fff;
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.25rem 0;
+
+}
+
+section article h2{
+    color: rgb(49, 21, 206);
+    border-color: rgb(192, 192, 192);
+    border-style: solid;
+    font-size: 30px;
+    
+}
+
+section article p {
+    color: black;
+    font-size: 20px;
+}
+
+section article:hover {
+    box-shadow: 0 0.1rem 0.4rem rgba(0,0,0,0.3);
+}
+
+section article h2, section article p, section article video, section article audio{
+    margin: 1rem;
+}
+
+
+footer{
+    background-color:rgb(0, 0, 0);
+    color: #fff;
+    padding: 1rem;
+    font-size: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+        .titulo {
+            flex-direction: column; /* Poner en columna */
+            text-align: center;
+            gap: 10px;
+        }
+
+        .titulo h1 {
+            font-size: 40px; /* Reducir tamaño en móvil */
+        }
+
+        .titulo p {
+            font-size: 16px;
+        }
+
+        .cap-titulo img {
+            width: 90%;   /* Que ocupe casi todo el ancho */
+            height: auto; /* Mantener proporción */
+        }
+
+        .contenedor-2 img,
+        .contenedor-3 img {
+            width: 100%;
+            height: auto;
+        }
+
+        .contenedor-3 {
+            flex-direction: column; /* Apilar en lugar de lado a lado */
+            gap: 20px;
+            text-align: center;
+        }
+
+        .boton-download img {
+            width: 100%;
+            height: auto;
+        }
+
+        .boton-download a {
+            display: inline-block;
+            font-size: 20px;
+            padding: 10px 30px;
+        }
+        }
